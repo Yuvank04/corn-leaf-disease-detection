@@ -1,0 +1,45 @@
+# Secrets and credentials
+kaggle.json
+**/kaggle.json
+.env
+.env.*
+*.pem
+*.key
+
+# Datasets and generated data
+data/
+datasets/
+plantvillage*/
+corn_dataset/
+/content/
+*.zip
+*.tar
+*.gz
+
+# Model checkpoints and experiment outputs
+models/
+checkpoints/
+outputs/
+runs/
+*.h5
+*.keras
+*.ckpt
+*.weights.h5
+
+# Notebook runtime artifacts
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+ENV/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
