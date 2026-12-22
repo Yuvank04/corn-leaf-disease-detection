@@ -43,3 +43,17 @@ ENV/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Java build files
+target/
+out/
+*.class
+
+# Dataset and models
+corn_dataset/
+dataset/
+models/
+*.h5
+
+# Credentials
+kaggle.json
